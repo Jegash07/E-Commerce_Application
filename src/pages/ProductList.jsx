@@ -26,7 +26,7 @@ const ProductList = () => {
                 setCategories(res.data);
             } catch (err) {
                 console.error(err);
-                toast.error('Failed to load categories');
+                toast.error('Failed to load categories. Please try again.');
             }
         };
         fetchCategories();
@@ -40,7 +40,7 @@ const ProductList = () => {
                 setProducts(res.data);
             } catch (err) {
                 console.error(err);
-                toast.error('Failed to load products. Check database connection.');
+                toast.error('Failed to load products. Please try again.');
             }
             finally { setLoading(false); }
         };

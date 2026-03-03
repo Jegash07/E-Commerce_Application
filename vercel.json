@@ -3,11 +3,5 @@
         "api/**/*.js": {
             "includeFiles": "ecommerce_final.sqlite"
         }
-    },
-    "rewrites": [
-        {
-            "source": "/api/(.*)",
-            "destination": "/api/server"
-        }
-    ]
+    }
 }
