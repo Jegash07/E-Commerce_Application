@@ -13,6 +13,21 @@ app.use(cors());
 app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 
+// Init DB
+const dbReadyPromise = initDB().catch(err => {
+    console.error('Database Initialization Error:', err);
+});
+
+// Middleware to block requests until DB is fully seeded/ready
+app.use(async (req, res, next) => {
+    try {
+        await dbReadyPromise;
+        next();
+    } catch (e) {
+        next(e);
+    }
+});
+
 // API Routes
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/products', require('./routes/productRoutes'));
@@ -34,10 +49,7 @@ if (!process.env.VERCEL) {
     });
 }
 
-// Init DB
-initDB().catch(err => {
-    console.error('Database Initialization Error:', err);
-});
+
 
 // Start Server
 if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL) {
