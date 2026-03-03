@@ -123,19 +123,19 @@ const initDB = async () => {
                 ('Classic Travel Backpack', 'Durable, water-resistant backpack optimized for everyday travel.', 1499.00, 120, 2, 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=800'),
                 ('Polarized Sunglasses', 'Trendy sunglasses with 100% UV protection and polarized lenses.', 899.00, 80, 2, 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=800'),
                 ('Running Sneakers', 'Lightweight and comfortable sports sneakers designed for professional athletes.', 3999.00, 60, 2, 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=800'),
-                ('Men''s Formal Shirt', 'Classic fit cotton formal shirt for office wear.', 899.00, 120, 2, 'https://images.unsplash.com/photo-1596755094514-f87e32f85e23?auto=format&fit=crop&q=80&w=800'),
+                ('Men''s Formal Shirt', 'Classic fit cotton formal shirt for office wear.', 899.00, 120, 2, 'https://loremflickr.com/800/800/shirt,formal,men?lock=1'),
                 
                 ('Ceramic Coffee Mug', 'Hand-crafted ceramic mug with a matte finish.', 299.00, 150, 3, 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&q=80&w=800'),
                 ('Premium Desk Organizer', 'Elegant wooden finish to keep workspace completely clean.', 699.00, 110, 3, 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&q=80&w=800'),
-                ('Cotton Bath Towels Set', 'Ultra-soft, highly absorbent 100% cotton towels.', 1099.00, 100, 3, 'https://images.unsplash.com/photo-1620601552504-2b73ee16a495?auto=format&fit=crop&q=80&w=800'),
-                ('Yoga Mat Extra Thick', 'Non-slip exercise mat perfect for yoga and pilates.', 799.00, 150, 3, 'https://images.unsplash.com/photo-1599557448889-4bc513b194a2?auto=format&fit=crop&q=80&w=800'),
-                ('Scented Soy Candle', 'Relaxing vanilla scent with a clean, smooth burn.', 399.00, 80, 3, 'https://images.unsplash.com/photo-1602874801007-bd458cb6c975?auto=format&fit=crop&q=80&w=800'),
-                ('Warm Throw Blanket', 'Cozy, woven throw blanket perfect for living rooms.', 1299.00, 90, 3, 'https://images.unsplash.com/photo-1580226685552-3a5fc764f697?auto=format&fit=crop&q=80&w=800'),
+                ('Cotton Bath Towels Set', 'Ultra-soft, highly absorbent 100% cotton towels.', 1099.00, 100, 3, 'https://loremflickr.com/800/800/towel,bath?lock=1'),
+                ('Yoga Mat Extra Thick', 'Non-slip exercise mat perfect for yoga and pilates.', 799.00, 150, 3, 'https://loremflickr.com/800/800/yoga,mat?lock=1'),
+                ('Scented Soy Candle', 'Relaxing vanilla scent with a clean, smooth burn.', 399.00, 80, 3, 'https://loremflickr.com/800/800/candle,scented?lock=1'),
+                ('Warm Throw Blanket', 'Cozy, woven throw blanket perfect for living rooms.', 1299.00, 90, 3, 'https://loremflickr.com/800/800/blanket,warm?lock=1'),
                 
                 ('Skincare Routine Kit', 'Complete daily facial kit with natural ingredients.', 2199.00, 95, 4, 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&q=80&w=800'),
                 ('Vitamin C Face Serum', 'Brightening and anti-aging daily vitamin serum.', 899.00, 120, 4, 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'),
                 ('Luxury Perfume Extract', 'Signature premium essence with a delicate fragrance.', 4599.00, 40, 4, 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&q=80&w=800'),
-                ('Charcoal Face Mask', 'Deep cleansing mask formulated to clear pores and purify.', 499.00, 150, 4, 'https://images.unsplash.com/photo-1596756611294-f2524a87c12f?auto=format&fit=crop&q=80&w=800'),
+                ('Charcoal Face Mask', 'Deep cleansing mask formulated to clear pores and purify.', 499.00, 150, 4, 'https://loremflickr.com/800/800/mask,face,beauty?lock=1'),
                 ('Natural Soap Bars', 'Handmade artisanal soap bars infused with botanical oils.', 299.00, 200, 4, 'https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&q=80&w=800')
             `);
             console.log('Products seeded.');
