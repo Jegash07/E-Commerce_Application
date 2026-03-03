@@ -26,7 +26,8 @@ const ProductList = () => {
                 setCategories(res.data);
             } catch (err) {
                 console.error(err);
-                toast.error('Failed to load categories. Please try again.');
+                const msg = err.response?.data?.error || err.message || 'Unknown error';
+                toast.error(`Failed to load categories: ${msg}`);
             }
         };
         fetchCategories();
@@ -40,7 +41,8 @@ const ProductList = () => {
                 setProducts(res.data);
             } catch (err) {
                 console.error(err);
-                toast.error('Failed to load products. Please try again.');
+                const msg = err.response?.data?.error || err.message || 'Unknown error';
+                toast.error(`Failed to load products: ${msg}`);
             }
             finally { setLoading(false); }
         };

@@ -26,7 +26,8 @@ const Home = () => {
                 setCategories(catRes.data);
             } catch (err) {
                 console.error(err);
-                toast.error('Could not load products. Please try again later.', { autoClose: 10000 });
+                const msg = err.response?.data?.error || err.message || 'Unknown error';
+                toast.error(`Could not load products. Backend says: ${msg}`, { autoClose: 10000 });
             } finally {
                 setLoading(false);
             }
