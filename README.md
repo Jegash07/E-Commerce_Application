@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # E-Commerce_Application
 =======
 # E-Commerce Application (MERN Stack with MySQL)
