@@ -19,7 +19,7 @@ exports.addToWishlist = async (req, res) => {
     const { product_id } = req.body;
     const userId = req.user.id;
     try {
-        await pool.query('INSERT IGNORE INTO wishlist (user_id, product_id) VALUES (?, ?)', [userId, product_id]);
+        await pool.query('INSERT OR IGNORE INTO wishlist (user_id, product_id) VALUES (?, ?)', [userId, product_id]);
         res.status(201).json({ message: 'Item added to wishlist' });
     } catch (err) {
         res.status(500).json({ error: err.message });

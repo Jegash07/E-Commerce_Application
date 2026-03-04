@@ -6,7 +6,7 @@ import { toast } from 'react-toastify';
 import { motion } from 'framer-motion';
 
 const Cart = () => {
-    const { user } = useContext(AuthContext);
+    const { user, updateCartCount } = useContext(AuthContext);
     const [cartItems, setCartItems] = useState([]);
     const [loading, setLoading] = useState(true);
     const navigate = useNavigate();
@@ -40,6 +40,7 @@ const Cart = () => {
             await API.delete(`/cart/${id}`);
             fetchCart();
             toast.success('Item removed');
+            if (updateCartCount) updateCartCount();
         } catch (err) { toast.error('Failed to remove item'); }
     };
 

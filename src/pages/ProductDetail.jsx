@@ -10,7 +10,7 @@ const ProductDetail = () => {
     const [product, setProduct] = useState(null);
     const [loading, setLoading] = useState(true);
     const [quantity, setQuantity] = useState(1);
-    const { user } = useContext(AuthContext);
+    const { user, updateCartCount } = useContext(AuthContext);
 
     useEffect(() => {
         const fetchProduct = async () => {
@@ -31,6 +31,7 @@ const ProductDetail = () => {
         try {
             await API.post('/cart', { product_id: product.id, quantity });
             toast.success('Added to cart!');
+            if (updateCartCount) updateCartCount();
         } catch (err) { toast.error('Failed to add to cart'); }
     };
 

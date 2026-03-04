@@ -4,7 +4,7 @@ import { AuthContext } from '../context/AuthContext';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 const Navbar = () => {
-    const { user, logout } = useContext(AuthContext);
+    const { user, logout, cartCount } = useContext(AuthContext);
 
     return (
         <nav className="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3 transition-all duration-300">
@@ -39,7 +39,7 @@ const Navbar = () => {
                         <Link to="/cart" className="text-dark position-relative hover-scale">
                             <i className="bi bi-bag fs-5"></i>
                             <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style={{ fontSize: '10px' }}>
-                                0
+                                {cartCount}
                             </span>
                         </Link>
 
@@ -49,7 +49,7 @@ const Navbar = () => {
                                     <i className="bi bi-person-circle fs-4 me-1 text-primary"></i>
                                     <span className="small fw-bold d-none d-lg-inline">{user.name}</span>
                                 </button>
-                                <ul className="dropdown-menu dropdown-menu-end shadow border-0 mt-3 p-2">
+                                <ul className="dropdown-menu dropdown-menu-lg-end shadow border-0 mt-3 p-2">
                                     <li><Link className="dropdown-item rounded py-2 small fw-bold" to="/account/orders">My Orders</Link></li>
                                     <li><Link className="dropdown-item rounded py-2 small fw-bold" to="/wishlist">Wishlist</Link></li>
                                     <li><hr className="dropdown-divider" /></li>
