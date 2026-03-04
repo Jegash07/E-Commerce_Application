@@ -12,11 +12,7 @@ const Footer = () => {
                         <p className="text-muted mb-4 pe-lg-5" style={{ lineHeight: '1.8' }}>
                             Discover the latest trends in fashion and technology. Premium products, secure payments, and global shipping. Your style, our passion.
                         </p>
-                        <div className="d-flex" style={{ gap: '1rem' }}>
-                            <a href="#" className="btn btn-primary btn-icon rounded-circle shadow-sm" style={{ width: '40px', height: '40px' }}><i className="bi bi-facebook"></i></a>
-                            <a href="#" className="btn btn-dark btn-icon rounded-circle shadow-sm" style={{ width: '40px', height: '40px' }}><i className="bi bi-twitter-x"></i></a>
-                            <a href="#" className="btn btn-danger btn-icon rounded-circle shadow-sm" style={{ width: '40px', height: '40px' }}><i className="bi bi-instagram"></i></a>
-                        </div>
+
                     </div>
                     <div className="col-6 col-md-3 col-lg-2">
                         <h6 className="fw-bold mb-4 text-dark uppercase small tracking-wider">Quick Links</h6>
@@ -47,11 +43,8 @@ const Footer = () => {
                 </div>
                 <hr className="my-5 border-light" />
                 <div className="row align-items-center">
-                    <div className="col-md-6 mb-3 mb-md-0 text-center text-md-start">
-                        <p className="text-muted small mb-0">&copy; 2026 E-Shop. All Rights Reserved. Created by Antigravity AI.</p>
-                    </div>
-                    <div className="col-md-6 text-center text-md-end">
-                        <img src="https://logodix.com/logo/1169641.png" height="30" className="opacity-75 grayscale" alt="Payments" />
+                    <div className="col-12 text-center text-md-start">
+                        <p className="text-muted small mb-0">&copy; 2026 E-Shop. All Rights Reserved.</p>
                     </div>
                 </div>
             </div>
