@@ -10,6 +10,7 @@ import Login from './pages/Login';
 import Signup from './pages/Signup';
 import OrderHistory from './pages/OrderHistory';
 import AdminDashboard from './pages/AdminDashboard';
+import ScrollToTop from './Components/ScrollToTop';
 import { useContext } from 'react';
 import { AuthContext } from './context/AuthContext';
 
@@ -18,6 +19,7 @@ function App() {
 
   return (
     <div className="d-flex flex-column min-vh-100">
+      <ScrollToTop />
       <Navbar />
       <main className="flex-grow-1">
         <Routes>

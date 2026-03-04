@@ -30,7 +30,7 @@ const Login = () => {
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
-                            className="bg-light p-5 rounded-4 shadow-sm border"
+                            className="bg-light p-4 p-md-5 rounded-4 shadow-sm border"
                         >
                             <div className="text-center mb-5">
                                 <h1 className="fw-bold display-5 mb-2 font-serif">Welcome Back</h1>

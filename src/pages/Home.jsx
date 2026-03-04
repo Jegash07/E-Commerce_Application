@@ -65,11 +65,11 @@ const Home = () => {
                                             backgroundPosition: 'center'
                                         }}
                                     ></div>
-                                    <div className="position-relative h-100 d-flex flex-column justify-content-center text-white px-5 px-lg-6">
+                                    <div className="position-relative h-100 d-flex flex-column justify-content-center text-white px-4 px-md-5 px-lg-6">
                                         <motion.h1
                                             initial={{ opacity: 0, x: -50 }}
                                             whileInView={{ opacity: 1, x: 0 }}
-                                            className="display-3 fw-bold mb-3 font-serif"
+                                            className="display-5 display-md-3 fw-bold mb-3 font-serif"
                                         >
                                             {banner.title}
                                         </motion.h1>
@@ -77,7 +77,7 @@ const Home = () => {
                                             initial={{ opacity: 0, x: -30 }}
                                             whileInView={{ opacity: 1, x: 0 }}
                                             transition={{ delay: 0.2 }}
-                                            className="lead mb-4 opacity-75 fs-4"
+                                            className="lead mb-4 opacity-75 fs-6 fs-md-4"
                                         >
                                             {banner.subtitle}
                                         </motion.p>
@@ -101,10 +101,10 @@ const Home = () => {
             {/* Popular Categories */}
             <section className="categories-section py-5">
                 <div className="container">
-                    <div className="d-flex justify-content-between align-items-center mb-5">
+                    <div className="d-flex flex-wrap justify-content-between align-items-end mb-4 mb-md-5 gap-3">
                         <div>
                             <span className="text-primary fw-bold text-uppercase small tracking-wider mb-2 d-block">Explore</span>
-                            <h2 className="fw-bold display-6 mb-0">Popular Categories</h2>
+                            <h2 className="fw-bold h2 display-md-6 mb-0">Popular Categories</h2>
                         </div>
                         <Link to="/products" className="btn btn-link text-dark text-decoration-none fw-bold">View All</Link>
                     </div>
@@ -141,7 +141,7 @@ const Home = () => {
                 <div className="container py-4">
                     <div className="text-center mb-5">
                         <span className="text-primary fw-bold text-uppercase small tracking-wider mb-2 d-block">Collections</span>
-                        <h2 className="fw-bold display-6 mb-3">Featured Products</h2>
+                        <h2 className="fw-bold h2 display-md-6 mb-3">Featured Products</h2>
                         <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>Curated list of our most loved and trending products for this season.</p>
                     </div>
 

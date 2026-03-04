@@ -18,7 +18,7 @@ const Navbar = () => {
                 </button>
 
                 <div className="collapse navbar-collapse" id="navbarNav">
-                    <ul className="navbar-nav mx-auto text-uppercase small fw-bold" style={{ gap: '1.5rem' }}>
+                    <ul className="navbar-nav mx-auto text-uppercase small fw-bold gap-2 gap-lg-4 my-3 my-lg-0">
                         <li className="nav-item">
                             <NavLink className="nav-link" to="/">Home</NavLink>
                         </li>
@@ -32,7 +32,7 @@ const Navbar = () => {
                         )}
                     </ul>
 
-                    <div className="d-flex align-items-center" style={{ gap: '1.5rem' }}>
+                    <div className="d-flex align-items-center gap-3 gap-lg-4">
                         <Link to="/wishlist" className="text-dark position-relative hover-scale">
                             <i className="bi bi-heart fs-5"></i>
                         </Link>
