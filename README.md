@@ -63,7 +63,3 @@ npm run fullstack
   - `pages/`: Page-level components.
   - `context/`: Authentication state management.
   - `api/`: Axios configuration for backend communication.
-
----
-Developed by **Antigravity AI**
->>>>>>> 9cc96f4 (initial commit)
